@@ -1,7 +1,7 @@
 
 查看签名信息
 1、查看keystore的信息
-Keytool –list –keystore android.keystore
+Keytool –list –ke* ystore android.keystore
 2、查看apk的签名信息
 jarsigner -verify -verbose -certs gintong.apk
 3、打包（是否正式签名，测试包启动后可以通过DDMS调试，默认使用debug签名）
